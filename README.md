@@ -1,4 +1,4 @@
-# 🐧 Linux Practice & Administration Notes
+# 🐧 Linux Practice & Administration Notes Э
 
 Репозиторий для фиксации практических заданий, шпаргалок по командной строке и полезных Bash-скриптов в рамках курсов (Stepik, LabEx) и профильных дисциплин колледжа (09.02.07 ИС&П).
 
